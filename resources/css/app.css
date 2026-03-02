@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background: radial-gradient(circle at top right, rgb(226 232 240 / 0.8), transparent 40%), #f8fafc;
+        font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+    }
+
+    .font-display {
+        font-family: 'Barlow', 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+    }
+
+    .dark body {
+        background: radial-gradient(circle at top right, rgb(30 41 59 / 0.6), transparent 40%), #020617;
+    }
+}
